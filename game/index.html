@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Quest You Finish GROWS a New Continent — 720 Quests, 1,080 Landmarks, 36 Districts, 288 Neighbors!</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a5e73; }
+  #game {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    transform: translate(-50%, -50%);
+    display: block;
+    touch-action: none;
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Every Quest Grows a Continent: an open world where finishing quests raises new districts from the sea. Move with WASD, press E to take and finish quests, F to ride vehicles, M for the map."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
